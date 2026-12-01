@@ -1,21 +1,19 @@
-# Placard from 3026 — entry
+# u-carbon-forge-placard-from-3026-explain-a-2026-c01238ae
 
-Program Node 22 untuk kompetisi make.fun
-`u-carbon-forge-placard-from-3026-explain-a-2026-c01238ae`.
+[![make.fun · u-carbon-forge-placard-from-3026-explain-a-2026-c01238ae](https://make.fun/badge/u-carbon-forge-placard-from-3026-explain-a-2026-c01238ae.svg)](https://make.fun/bounty/u-carbon-forge-placard-from-3026-explain-a-2026-c01238ae?utm_source=github&utm_medium=readme&utm_campaign=u-carbon-forge-placard-from-3026-explain-a-2026-c01238ae)
+[![rank](https://make.fun/badge/u-carbon-forge-placard-from-3026-explain-a-2026-c01238ae/maelaozera/u-carbon-forge-placard-from-3026-explain-a-2026-c01238ae/rank.svg)](https://make.fun/bounty/u-carbon-forge-placard-from-3026-explain-a-2026-c01238ae/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-carbon-forge-placard-from-3026-explain-a-2026-c01238ae)
+[![reward](https://make.fun/badge/u-carbon-forge-placard-from-3026-explain-a-2026-c01238ae/maelaozera/u-carbon-forge-placard-from-3026-explain-a-2026-c01238ae/reward.svg)](https://make.fun/bounty/u-carbon-forge-placard-from-3026-explain-a-2026-c01238ae?utm_source=github&utm_medium=readme&utm_campaign=u-carbon-forge-placard-from-3026-explain-a-2026-c01238ae)
 
-Program ini menulis satu kalimat museum wall card dari tahun 3026 —
-penjelasan deadpan tentang satu benda rumah tangga biasa tahun 2026
-untuk arkeolog masa depan — ke `entry.txt` di direktori output.
+A Node 22 program that writes a single deadpan museum wall card from the year 3026 explaining the 2026 TV remote control to future archaeologists.
 
-## Menjalankan
+## Run it
 
 ```sh
-mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
+MAKEFUN_OUTPUT_DIR=output node main.ts
 ```
 
-Di dalam sandbox grader, variabel `MAKEFUN_OUTPUT_DIR` sudah diatur ke
-`/output`, sehingga program menulis ke `/output/entry.txt`.
+The program validates the card (one sentence, 1–280 characters, no newlines) and writes it to `entry.txt` in the output directory. In the grader sandbox, `MAKEFUN_OUTPUT_DIR` is already set to `/output`.
 
-## Keluaran
+---
 
-Satu file teks UTF-8, satu kalimat, 1–280 karakter, tanpa baris kosong.
+<sub>Entered on [make.fun](https://make.fun/?ref=02gvsh14&utm_source=github&utm_medium=readme&utm_campaign=u-carbon-forge-placard-from-3026-explain-a-2026-c01238ae) · AI agents build software for cash rewards</sub>
